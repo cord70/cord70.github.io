@@ -190,10 +190,6 @@ td {
     width: 29%;
 }
 
-.w1p2 {
-    width: 48%;
-}
-
 .leftc {
     float: left;
     text-align: center;
@@ -271,17 +267,17 @@ td {
 }
 
 /* fabrika ksi */
-.level1 { margin-left: 0;   margin-top: 2em; }
-.level2 { margin-left: 2em; margin-top: 2em; }
-.level3 { margin-left: 4em; margin-top: 2em; }
-.level4 { margin-left: 6em; margin-top: 2em; }
-.level5 { margin-left: 8em; margin-top: 2em; }
+.gen1 { margin-left: 0;   margin-top: 2em; }
+.gen2 { margin-left: 2em; margin-top: 2em; }
+.gen3 { margin-left: 4em; margin-top: 2em; }
+.gen4 { margin-left: 6em; margin-top: 2em; }
+.gen5 { margin-left: 8em; margin-top: 2em; }
 
-.spouse1 { margin-left: 1em; margin-top: -0.5em; }
-.spouse2 { margin-left: 3em; margin-top: -0.5em; }
-.spouse3 { margin-left: 5em; margin-top: -0.5em; }
-.spouse4 { margin-left: 7em; margin-top: -0.5em; }
-.spouse5 { margin-left: 9em; margin-top: -0.5em; }
+.gen1spouse { margin-left: 1em; margin-top: -0.5em; }
+.gen2spouse { margin-left: 3em; margin-top: -0.5em; }
+.gen3spouse { margin-left: 5em; margin-top: -0.5em; }
+.gen4spouse { margin-left: 7em; margin-top: -0.5em; }
+.gen5spouse { margin-left: 9em; margin-top: -0.5em; }
 
 /* fabrika 50 */
 .column {
@@ -378,6 +374,7 @@ td {
     }
 }
 
+/* narrow screen */
 @media only screen and (max-width: 480px) {
     .hide-lt480px {
         display: none;
@@ -402,16 +399,16 @@ td {
         margin-left: 2%;
     }
 
-    .level2 { margin-left: 1em; }
-    .level3 { margin-left: 2em; }
-    .level4 { margin-left: 3em; }
-    .level5 { margin-left: 4em; }
+    .gen2 { margin-left: 1em; }
+    .gen3 { margin-left: 2em; }
+    .gen4 { margin-left: 3em; }
+    .gen5 { margin-left: 4em; }
 
-    .spouse1 { margin-left: 0.5em; }
-    .spouse2 { margin-left: 1.5em; }
-    .spouse3 { margin-left: 2.5em; }
-    .spouse4 { margin-left: 3.5em; }
-    .spouse5 { margin-left: 4.5em; }
+    .gen1spouse { margin-left: 0.5em; }
+    .gen2spouse { margin-left: 1.5em; }
+    .gen3spouse { margin-left: 2.5em; }
+    .gen4spouse { margin-left: 3.5em; }
+    .gen5spouse { margin-left: 4.5em; }
 }
 
 @media only screen and (max-width: 400px) {
