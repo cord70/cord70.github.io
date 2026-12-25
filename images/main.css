@@ -271,11 +271,6 @@ td {
 }
 
 /* fabrika ksi */
-.w700 {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
 .level1 { margin-left: 0;   margin-top: 2em; }
 .level2 { margin-left: 2em; margin-top: 2em; }
 .level3 { margin-left: 4em; margin-top: 2em; }
