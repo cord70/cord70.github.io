@@ -250,6 +250,10 @@ td {
     border-left: var(--border1);
 }
 
+.menu-toggle {
+    display: none;
+}
+
 .headquote {
     /* эпиграф */
     margin-left: 30%;
@@ -344,7 +348,7 @@ td {
 }
 
 /* Responsive adjustments */
-@media only screen and (max-width: var(--maxContentWidth)) {
+@media only screen and (max-width: 960px) {
     main {
         float: none;
         padding: 0.5rem;
@@ -359,6 +363,55 @@ td {
         border-top: var(--border1);
         margin-top: 1rem;
         padding-top: 1rem;
+    }
+
+	/* menu-button */
+    header {
+        padding-right: 3.25rem;
+    }
+
+    .menu-toggle {
+        position: fixed;
+        top: 0.5rem;
+        right: 0.5rem;
+        z-index: 1001;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        padding: 0;
+        border: var(--border1);
+        border-radius: var(--borderRadius);
+        background: var(--bg-surfaceColor);
+        color: var(--text-mainColor);
+        font: inherit;
+        font-size: 1.75rem;
+        line-height: 1;
+        cursor: pointer;
+    }
+
+    .leftnav {
+        display: none;
+        position: fixed;
+        top: 3.25rem;
+        right: 0.5rem;
+        z-index: 1000;
+        width: 22rem;
+        max-width: calc(100vw - 1rem);
+        max-height: calc(100vh - 4rem);
+        overflow-y: auto;
+        margin: 0;
+        padding: 0.5rem 0.75rem;
+        border: var(--border1);
+        border-radius: var(--borderRadius);
+        background: var(--bg-surfaceColor);
+        box-shadow: 0 2px 8px var(--img-shadowColor);
+        text-align: left;
+    }
+
+    .leftnav.is-open {
+        display: block;
     }
 
     .headquote {

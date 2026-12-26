@@ -185,8 +185,42 @@ function includeMenu() {
         }
 
     var nav = document.createElement('nav'); nav.className = 'leftnav';
+    nav.id = 'site-menu';
     nav.innerHTML = removeSelfRef(menu);
     m.appendChild(nav);
+
+	// menu-button:
+    var toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'menu-toggle';
+    toggle.setAttribute('aria-controls', nav.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', pagelang == 'ru' ? 'Открыть меню' : 'Open menu');
+    toggle.setAttribute('title', pagelang == 'ru' ? 'Меню' : 'Menu');
+    toggle.textContent = '⋮';
+    document.body.appendChild(toggle);
+
+    function closeMenu() {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+    }
+
+    toggle.addEventListener('click', function () {
+        var isOpen = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.addEventListener('click', function (event) {
+        if (!nav.contains(event.target) && !toggle.contains(event.target))
+            closeMenu();
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key == 'Escape' && nav.classList.contains('is-open')) {
+            closeMenu();
+            toggle.focus();
+        }
+    });
 }
 
 
