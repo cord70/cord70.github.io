@@ -5,7 +5,6 @@ const menu = (pagelang == 'ru') ?
   <p><a href="ai/index.html"> О конструкции ощущающей машины</a></p>\
   <p><a href="world/space.html"> Происхождение пространства</a></p>\
   <p><a href="science/index.html"> Сложные задачи</a></p>\
-  <p><a href="science/FTL-causality.html"> Пример нарушения причинности</a></p>\
   <p> &nbsp;</p>\
   <p><a href="search.html"> Поиск по сайту</a></p>\
   <p><a href="en.html"> English page</a></p>'
