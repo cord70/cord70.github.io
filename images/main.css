@@ -51,7 +51,7 @@
 @media print {
     .noprint,
     .foot1,
-    .leftnav {
+    .sidemenu {
         display: none;
     }
 }
@@ -113,7 +113,7 @@ a:focus-visible {
 
 /* Give extra clickable padding only to navigation links, not mid-sentence text */
 header a,
-.leftnav a,
+.sidemenu a,
 .foot1 a,
 footer a {
     display: inline-block;
@@ -241,7 +241,7 @@ td {
     text-align: left;
 }
 
-.leftnav {
+.sidemenu {
     /* левая навигация */
     float: left;
     width: calc(100% - var(--maxContentWidth));
@@ -354,7 +354,7 @@ td {
         padding: 0.5rem;
     }
 
-    .leftnav {
+    .sidemenu {
         float: none;
         width: 100%;
         max-width: 100%;
@@ -391,7 +391,7 @@ td {
         cursor: pointer;
     }
 
-    .leftnav {
+    .sidemenu {
         display: none;
         position: fixed;
         top: 3.25rem;
@@ -410,7 +410,7 @@ td {
         text-align: left;
     }
 
-    .leftnav.is-open {
+    .sidemenu.is-open {
         display: block;
     }
 

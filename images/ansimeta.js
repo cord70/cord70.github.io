@@ -184,7 +184,7 @@ function includeMenu() {
             break;
         }
 
-    var nav = document.createElement('nav'); nav.className = 'leftnav';
+    var nav = document.createElement('nav'); nav.className = 'sidemenu';
     nav.id = 'site-menu';
     nav.innerHTML = removeSelfRef(menu);
     m.appendChild(nav);
