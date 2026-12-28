@@ -280,9 +280,6 @@ td {
 .gen5spouse { margin-left: 9em; margin-top: -0.5em; }
 
 /* fabrika 50 */
-.column {
-}
-
 .page {
     width: 680px;
     max-width: 100%;	
@@ -292,14 +289,11 @@ td {
 }
 
 .home {    
-    padding-top: 12px;  
-}
-
-.pageimg {
+    padding-top: 10px;  
 }
 
 .number {
-    padding-top: 12px; 
+    padding-top: 10px; 
 }
 
 .prev,
