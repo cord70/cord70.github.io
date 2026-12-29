@@ -289,11 +289,13 @@ td {
 }
 
 .home {    
-    padding-top: 10px;  
+    margin: 0;  
+    padding-top: 12px;
 }
 
 .number {
-    padding-top: 10px; 
+    margin: 0;  
+    padding-top: 12px;
 }
 
 .prev,
