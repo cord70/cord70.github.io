@@ -1,0 +1,446 @@
+@charset "UTF-8";
+/* main.css retouched by gemini on 20261221 */
+
+/* cyber tarmo photo fabrika */
+
+:root {
+    --bg-surfaceColor: #ffffff;
+    --bg-selColor: #edf8fc;
+    --bg-link-hoverColor: #b9fae6;
+    --text-mainColor: #1f2328;
+    --text-mutedColor: #59636e;
+    --linkColor: #1a0dab;
+    --visitedColor: #681da8;
+    --borderColor: #a0a0a0;
+    --img-shadowColor: #707070;
+    --bg-image: url("sky.jpg");
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-surfaceColor: #161b22;
+        --bg-selColor: #1a2a33;
+        --bg-link-hoverColor: #214e41;
+        --text-mainColor: #e6edf3;
+        --text-mutedColor: #9aa4b2;
+        --linkColor: #8ab4f8;
+        --visitedColor: #c58af9;
+        --borderColor: #4a5568;
+        --img-shadowColor: #000000;
+        --bg-image: none;
+    }
+
+    body {
+        background-color: #0d1117;        
+    }
+}
+
+:root {
+    --border1: 1px solid var(--borderColor);
+    --borderRadius: 4px;
+    --maxPageWidth: 960px;
+    --maxContentWidth: 750px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@media print {
+    .noprint,
+    .foot1,
+    .sidemenu {
+        display: none;
+    }
+}
+
+body {
+    background-image: var(--bg-image);
+    color: var(--text-mainColor);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.55;
+    min-width: 240px;
+    max-width: var(--maxPageWidth);
+    margin: 0 auto;
+    padding: 0 0.5rem;
+}
+
+header {
+    max-width: var(--maxPageWidth);
+    min-height: 65px;
+}
+
+footer {
+    clear: both;
+    max-width: var(--maxContentWidth);
+}
+
+main {
+    /* содержание */
+    float: left;
+    width: 100%;
+    max-width: var(--maxContentWidth);
+    min-height: 600px;
+    background-color: var(--bg-surfaceColor);
+    padding: 0.75rem;
+}
+
+.foot1 {
+    /* для дополнительных ссылок */
+    clear: both;
+    width: 100%;
+    max-width: var(--maxContentWidth);
+    min-height: 3em;
+    border-bottom: var(--border1);
+}
+
+a {   
+    text-decoration: none;
+    text-underline-offset: 0.2em;
+    border-radius: 3px;
+    transition: background-color 0.15s ease;
+}
+
+a:link{color:var(--linkColor);}
+a:visited{color:var(--visitedColor);}
+
+a:hover,
+a:focus-visible {
+    background: var(--bg-link-hoverColor);
+}
+
+/* Give extra clickable padding only to navigation links, not mid-sentence text */
+header a,
+.sidemenu a,
+.foot1 a,
+footer a {
+    display: inline-block;
+    padding: 0.25em 0.5em;
+}
+
+ul,
+ol {
+    list-style-position: outside;
+    padding-left: 1.5em;
+}
+
+li {
+    padding-right: 1em;
+    line-height: 1.55;
+    margin-bottom: 0.45em;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2 {
+    text-align: center;
+    line-height: 1.25;
+}
+
+p {
+    line-height: 1.6;
+    margin: 0.65em 0.5em;
+}
+
+td {
+    padding: 0.4em;
+}
+
+/* Utility classes */
+.cr {
+    clear: both;
+}
+
+.white {
+    background-color: var(--bg-surfaceColor);
+}
+
+.sel {
+    /* sky */
+    background-color: var(--bg-selColor);
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.center {
+    text-align: center;
+}
+
+.ref a {
+    font-weight: bold;
+}
+
+.w1p3 {
+    width:210px;   
+}
+
+.leftc {
+    float: left;
+    text-align: center;
+}
+
+.rightc {
+    float: right;
+    text-align: center;
+}
+
+.leftc img,
+.rightc img {
+    /* красивая рамка css3 без фона */
+    border: var(--border1);
+    border-radius: var(--borderRadius);
+    box-shadow: 1px 2px 6px var(--img-shadowColor);
+}
+
+.formula {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.big {
+    /* отменяет font formula */
+    font-size: larger;
+    font-weight: normal;
+}
+
+.small {
+    font-size: smaller;
+}
+
+.txt {
+    /* выделенный абзац для текста */
+    margin: 0.75em 10%;
+    padding: 0.75em 1.25em;
+    border: var(--border1);
+    border-radius: var(--borderRadius);
+}
+
+.txt::first-letter {
+    font-weight: bold;
+}
+
+.txthead {
+    /* заголовок перед txt */
+    margin-left: 10%;
+    text-align: left;
+}
+
+.sidemenu {
+    /* левая навигация */
+    float: left;
+    width: calc(100% - var(--maxContentWidth));
+    min-width:194px;
+    padding: 0.5rem 0.75rem;
+    border-left: var(--border1);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.headquote {
+    /* эпиграф */
+    margin-left: 30%;
+    border-bottom: var(--border1);
+    font-size: smaller;
+    color: var(--text-mutedColor);
+    padding: 0.5em;
+}
+
+.border {
+    border: var(--border1);
+    border-radius: var(--borderRadius);
+    margin: 0.5em;
+    padding: 0.5em;
+}
+
+/* fabrika ksi */
+.gen1 { margin-left: 0;   margin-top: 2em; }
+.gen2 { margin-left: 2em; margin-top: 2em; }
+.gen3 { margin-left: 4em; margin-top: 2em; }
+.gen4 { margin-left: 6em; margin-top: 2em; }
+.gen5 { margin-left: 8em; margin-top: 2em; }
+
+.gen1spouse { margin-left: 1em; margin-top: -0.5em; }
+.gen2spouse { margin-left: 3em; margin-top: -0.5em; }
+.gen3spouse { margin-left: 5em; margin-top: -0.5em; }
+.gen4spouse { margin-left: 7em; margin-top: -0.5em; }
+.gen5spouse { margin-left: 9em; margin-top: -0.5em; }
+
+/* fabrika 50 */
+.page {
+    width: 680px;
+    max-width: 100%;	
+    background: url("fabrika-frame100.jpg") no-repeat;
+    text-align: center;     
+    font-weight: bold;
+}
+
+.home {    
+    margin: 0;  
+    padding-top: 12px;
+}
+
+.number {
+    margin: 0;  
+    padding-top: 12px;
+}
+
+.prev,
+.next {
+    clear: none;
+    padding: 12px;
+    background-color: var(--bg-surfaceColor);
+    font-weight: bold;
+    text-align: center;
+}
+
+.prev {
+    float: left;
+}
+
+.next {
+    float: right;
+}
+
+/* Modern responsive 16:9 video container */
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Responsive adjustments */
+@media only screen and (max-width: 960px) {
+    main {
+        float: none;
+        padding: 0.5rem;
+    }
+
+    .sidemenu {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        border-left: none;
+        border-top: var(--border1);
+        margin-top: 1rem;
+        padding-top: 1rem;
+    }
+
+	/* menu-button */
+    header {
+        padding-right: 3.25rem;
+    }
+
+    .menu-toggle {
+        position: fixed;
+        top: 0.5rem;
+        right: 0.5rem;
+        z-index: 1001;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        padding: 0;
+        border: var(--border1);
+        border-radius: var(--borderRadius);
+        background: var(--bg-surfaceColor);
+        color: var(--text-mainColor);
+        font: inherit;
+        font-size: 1.75rem;
+        line-height: 1;
+        cursor: pointer;
+    }
+
+    .sidemenu {
+        display: none;
+        position: fixed;
+        top: 3.25rem;
+        right: 0.5rem;
+        z-index: 1000;
+        width: 22rem;
+        max-width: calc(100vw - 1rem);
+        max-height: calc(100vh - 4rem);
+        overflow-y: auto;
+        margin: 0;
+        padding: 0.5rem 0.75rem;
+        border: var(--border1);
+        border-radius: var(--borderRadius);
+        background: var(--bg-surfaceColor);
+        box-shadow: 0 2px 8px var(--img-shadowColor);
+        text-align: left;
+    }
+
+    .sidemenu.is-open {
+        display: block;
+    }
+
+    .headquote {
+        margin-left: 10%;
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    .page {
+        background: none;
+        clear: both;
+        width: 100%;
+    }
+}
+
+/* narrow screen */
+@media only screen and (max-width: 400px) {
+    .hide-lt480px {
+        display: none;
+    }
+
+    /* p, */
+    h1,
+    h2,
+    h3,
+    h4 {
+        clear: both;
+        float: none;
+    }
+
+    .txt,
+    blockquote {
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+
+    .txthead {
+        margin-left: 2%;
+    }
+
+    .gen2 { margin-left: 1em; }
+    .gen3 { margin-left: 2em; }
+    .gen4 { margin-left: 3em; }
+    .gen5 { margin-left: 4em; }
+
+    .gen1spouse { margin-left: 0.5em; }
+    .gen2spouse { margin-left: 1.5em; }
+    .gen3spouse { margin-left: 2.5em; }
+    .gen4spouse { margin-left: 3.5em; }
+    .gen5spouse { margin-left: 4.5em; }
+}
